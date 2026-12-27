@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "flip_clock",
+    "restype": "canopus",
+    "name": "翻页时钟",
+    "description": "实时读秒、带真实翻页动画的手环翻页时钟。支持横屏 / 竖屏切换、日期显示开关、桌面图标启动与右滑返回；内置十二生肖新年全屏年画在元旦与春节当天自动展示；首次打开时可能时钟不会翻页，退出重开即可。\n交流群：653081069",
+    "preview": [
+      "media/预览02-横屏时钟与新年-10Pro.webp"
+    ],
+    "icon": "media/图标-翻页时钟-500x500.webp",
+    "cover": "media/封面-翻页时钟-1200x800.png",
+    "author": [
+      {
+        "name": "lph",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/flip_clock-1.0.0-band11.canopus",
+      "versionCode": 1,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.188"
+        ]
+      }
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/flip_clock-1.0.0-band11.canopus",
+      "versionCode": 1,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.188"
+        ]
+      }
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/flip_clock-1.0.0-10pro.canopus",
+      "versionCode": 1,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.036",
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "canopusManager": {
+      "minVersion": "0.1.0"
+    }
+  }
+}
