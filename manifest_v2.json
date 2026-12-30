@@ -8,7 +8,7 @@
       "media/预览02-横屏时钟与新年-10Pro.webp"
     ],
     "icon": "media/图标-翻页时钟-500x500.webp",
-    "cover": "media/封面-翻页时钟-1200x800.png",
+    "cover": "media/media-5488064451000639153_edit_259427804604162.png",
     "author": [
       {
         "name": "lph",
@@ -19,9 +19,9 @@
   "links": [],
   "downloads": {
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/flip_clock-1.0.0-band11.canopus",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/11.canopus",
+      "versionCode": 2,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -32,9 +32,9 @@
       }
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/flip_clock-1.0.0-band11.canopus",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/11.canopus",
+      "versionCode": 2,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -45,9 +45,9 @@
       }
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/flip_clock-1.0.0-10pro.canopus",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/10pro.canopus",
+      "versionCode": 2,
       "canopus": {
         "abi": 2,
         "targets": [
