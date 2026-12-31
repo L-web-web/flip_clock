@@ -5,10 +5,14 @@
     "name": "翻页时钟",
     "description": "实时读秒、带真实翻页动画的手环翻页时钟。支持横屏 / 竖屏切换、日期显示开关、桌面图标启动与右滑返回；内置十二生肖新年全屏年画在元旦与春节当天自动展示；首次打开时可能时钟不会翻页，退出重开即可。\n交流群：653081069",
     "preview": [
-      "media/预览02-横屏时钟与新年-10Pro.webp"
+      "media/Doubao_e90495c4-dea3-4705-8c86-c96f85f856bf_edit_271739256373637.png",
+      "media/Doubao_67ba470e-424f-40ee-8ba0-ef4c5d886715_edit_271799636556441.png",
+      "media/Doubao_19ecad4e-9bab-42b3-b36f-9ea90d899560_edit_273271771974445.png",
+      "media/Doubao_b15d7ed8-848b-4188-9260-e6d21d380869_edit_273246422762991.png",
+      "media/Doubao_01e46d65-47ce-444d-9687-a96ba0e7c0dc_edit_271821808562167.webp"
     ],
     "icon": "media/图标-翻页时钟-500x500.webp",
-    "cover": "media/media-5488064451000639153_edit_259427804604162.png",
+    "cover": "media/Doubao_96ceb3d9-a0ee-4105-a197-502257aa6063_edit_274085388805571.png",
     "author": [
       {
         "name": "lph",
